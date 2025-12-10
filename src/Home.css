@@ -1,0 +1,541 @@
+.barhome{
+    width: 100%;
+    height: 7vh;
+    position: fixed;
+    box-shadow: rgba(0, 0, 0, 0.5) 0px 5px 5px;
+    display: flex;
+    flex-direction: row;
+    top: 0;
+    background: transparent;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 100;
+    
+}
+.homebarcover{
+    background-color: #ffb109;
+position: absolute;
+width: 100%;
+height: 7vh;
+opacity: 0.5;
+}
+.logo{
+    margin-left: 2%;
+    z-index: 1;
+opacity:1;
+width: 10em;
+}
+
+.deconnect {
+  align-items: center;
+  background-image: linear-gradient(144deg,#AF40FF, #5B42F3 50%,#00DDEB);
+  border: 0;
+  border-radius: 5px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  box-sizing: border-box;
+  color: #FFFFFF;
+  display: flex;
+  font-family: Phantomsans, sans-serif;
+  font-size: 1em;
+  justify-content: center;
+  z-index: 1;
+   margin-right: 2%;
+  gap:5px;
+  
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  cursor: pointer;
+  height: 5vh;
+  width: 20%;
+}
+
+.deconnect:hover {
+  transform: scale(1.05);
+  transition: 1s ease-in-out;
+}
+#menu{
+    
+    display:inline-block;
+    width: 50%;
+    height: 4vh;
+    text-align: center;
+    
+}
+
+.link{
+    position: relative;
+    text-decoration: none;
+    color: #f0ebe7;
+    letter-spacing: 0.5px;
+    opacity: 1;
+    list-style: none;
+    width: 14vw;
+    font-family: "calibri", fantasy;
+    font-weight: bold;
+    display: inline;
+}
+
+    
+
+.inlink{
+    text-decoration: none;
+    color: #000000;
+    margin-left: 20px;
+    background-color: none;
+    display: inline;
+    font-size: 3vh;
+    text-align: center;
+
+    
+}
+#menu:hover .inlink {
+opacity: 0.2;
+cursor: pointer;
+transition:0.6s ease;
+color: #2f7fda;
+}
+.inlink:hover{
+    color: #2f7fda;
+}
+#menu .inlink:hover{
+    opacity: 1;
+    transition: opacity 0.6s ease;
+    border-bottom: 3px solid;
+
+}
+.homecover{
+    width: 100%;
+    height: 90vh;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.imgcover{
+    position: absolute;
+    width: 100%;
+    height: 90vh;
+    opacity: 0.5;
+    z-index: -1;
+
+}
+.date{
+    text-align: center;
+    font-family: 'Calibri', sans-serif;
+    font-size: 5em;
+    margin-top: 10%;
+}
+.titlewell{
+    margin-top: -2%;
+    font-family: 'Kreon';
+    text-align: center;
+    font-size: 4vw;
+}
+span{
+    color:#2669e4
+}
+.iconwell{
+    width: 30vh;
+    margin-left: 80%;
+    margin-top: -6%;
+}
+.searchdiv{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 1%;
+    align-items: center;
+}
+.auteur{
+    display: flex;
+    align-items: center;
+}
+.inputch {
+  font-size: 1em;
+  padding: 10px 10px 10px 5px;
+  display: block;
+  width: 30%;
+  height: 1vh;
+  background: transparent;
+  border: 1px solid;
+  border-color:#FFB109;
+  border-radius: 2px;
+}
+.inputch:focus{
+    outline:none;
+}
+.chercherbtn{
+align-items: center;
+  background-image: linear-gradient(144deg,#AF40FF, #5B42F3 50%,#00DDEB);
+  border: 0;
+  border-radius: 5px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  box-sizing: border-box;
+  color: #FFFFFF;
+  display: flex;
+  font-family: Phantomsans, sans-serif;
+  font-size: 1em;
+  justify-content: center;
+  z-index: 1;  
+  gap:5px;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  cursor: pointer;
+  height: 5vh;
+  width: 15%;
+  margin-left: -5%;
+}
+
+.chercherbtn:hover {
+  transform: scale(1.05);
+  transition: 1s ease-in-out;}
+.showall{
+align-items: center;
+  background-color: transparent;
+  border: 2px solid #3A0BF9;
+  box-sizing: border-box;
+  color: #3A0BF9;
+  cursor: pointer;
+  display: inline-flex;
+  fill: #000;
+  font-family: Inter,sans-serif;
+  font-size: 0.8em;
+  font-weight: 600;
+  height: 48px;
+  justify-content: center;
+  letter-spacing: -.8px;
+  line-height: 24px;
+  min-width: 140px;
+  outline: 0;
+  padding: 0 17px;
+  text-align: center;
+  text-decoration: none;
+  transition: all .3s;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  width: 20%;
+  border-radius: 5px;
+  height: 5vh;
+}
+
+
+
+.showall:hover {
+  border-color: #06f;
+  color: #06f;
+  fill: #06f;
+  background-color: #bbebee;
+}
+/* ============================card======================== */
+.cards{
+    margin-top: 5%;
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.card{
+    width: 20vw;
+    height: 65vh;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: rgba(0,0,0,1) 0px 0px 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    justify-content: space-between;
+    transition: 1s ease;
+    position: relative;
+}
+.card:hover{
+    box-shadow: rgba(0, 0, 0, 0.5) 0px 0px 40px;
+    transform: scale(1.02);
+    transform: translateY(-2%);
+}
+.card>*{
+    margin-bottom: -4px;
+}
+.gard{
+    width: 70%;
+    height: 40vh;
+    border-radius:10px ;
+        transition: 1s ease;
+
+}
+.card:hover .gard{
+    transform: scale(1);
+}
+.livretitre{
+    font-family: "Bakbak One";
+    font-size: 1.2vw;
+    text-align: center;
+}
+.livreauteur{
+    font-family: "Noticia Text";
+    font-size: 1em;
+}
+.livreorg{
+    font-family: "Readex PRO";
+    font-size: 0.7em;
+}
+.dispo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}
+.disponible{
+    color: #0cb781;
+    font-size: small;
+}
+.pdf{
+    background-color: #13f26f;
+    border-radius: 10px;
+    color: white;
+    font-size: smaller;
+    padding: 5px 10px;
+}
+#btnemp{
+    width: 90%;
+    
+
+}
+.aucunlivre{
+    text-align: center;
+    font-family: "Algerian";
+    font-size: 5vw;
+    font-weight: bolder;
+}
+/* composant confirmer l'emprunt */
+.Emprunt{
+    width: 90%;
+    height: 75vh;
+    margin: 4% auto;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 1) 0px 0px 5px;
+    display: flex;
+    flex-direction: row;
+    
+}
+.Emprunt1{
+    width: 30%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Emprunt2{
+    width: 70%;
+    padding-left: 1%;
+    padding-right: 1%;
+   
+}
+.domaine{
+    font-family: "Kreon";
+    color: #29ed17;
+    font-size: 3vw;
+    
+}
+.imgemprunt{
+    border-radius: 10px;
+    width: 20vw;
+     animation: rotate 3s ease 1 both;
+}
+.titreemprunt{
+    font-family: "arial";
+    font-size: 2vw;
+    margin-bottom: -1%;
+    text-align: center;
+}
+.auteuremprunt{
+    font-size: 1.5vw;
+    margin-bottom: -1%;
+
+}
+
+.presentationemprunt{
+    color:#2669e4;
+    font-family: 'Courier New', Courier, monospace;  
+        margin-bottom: -0.8%;
+ 
+}
+.hremprunt{
+    width: 100%;
+    background-color: #2669e4;
+}
+.textemprunt{
+    width: 100%;
+    font-size: 1.1vw;
+    text-align: justify;
+        margin-bottom: 5%;
+
+}
+.paraemprunt{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.labelemprunt{
+    font-size: 1.5vw;
+}
+.typeemprunt{
+    width: 15vw;
+    height: 4vh;
+    border:1px solid #3a0bf9;
+    
+}
+.confirmerbuttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.btnempruntannuler{
+align-items: center;
+  background-image: linear-gradient(144deg, #f57012 50%,#feb415 );
+  border: 0;
+  border-radius: 5px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  box-sizing: border-box;
+  color: #FFFFFF;
+  display: flex;
+  font-family: Phantomsans, sans-serif;
+  font-size: 1em;
+  justify-content: center;
+  z-index: 1;
+   margin-right: 2%;
+  gap:5px;
+  
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  cursor: pointer;
+  height: 5vh;
+  width: 30%;
+  margin-top:5%;
+  margin-left: 40%;
+      
+
+}
+
+.btnempruntannuler:hover {
+  transform: scale(1.05);
+  transition: 1s ease-in-out;
+}
+.btnemprunt {
+  align-items: center;
+  background-image: linear-gradient(144deg,#AF40FF, #5B42F3 50%,#00DDEB);
+  border: 0;
+  border-radius: 5px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  box-sizing: border-box;
+  color: #FFFFFF;
+  display: flex;
+  font-family: Phantomsans, sans-serif;
+  font-size: 1em;
+  justify-content: center;
+  z-index: 1;
+   margin-right: 2%;
+  gap:5px;
+  
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  cursor: pointer;
+  height: 5vh;
+  width: 30%;
+    margin-top:5%;
+      
+
+}
+
+.btnemprunt:hover {
+  transform: scale(1.05);
+  transition: 1s ease-in-out;
+}
+/* =========================================================== */
+
+.bottom{
+    width: 100%;
+    background-color: #24c3fd;
+    height: 40vh;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+
+}
+.bottom1{
+    height: 40em;
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+    justify-content: space-evenly;
+}
+.bottom1>*{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap:5px;
+}
+.bottom img{
+    height: 5vh;
+    width:5vw;
+
+}
+.info{
+    font-size: 0.8em;
+    text-align: center;
+}
+
+.bottom2{
+    height: 60em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+
+}
+#logobottom{
+    width: 25%;
+    height: 20vh;
+}
+.rights{
+    font-family: "Kreon";
+    color: #FFFFFF;
+    font-size: medium;
+}
+@keyframes rotate{
+    0%{
+        transform:translateY(-5%) ;
+    }
+    25%{
+                transform:translateY(5%) ;
+
+    }
+    
+
+    
+    75%{
+                transform:translateY(-5%) ;
+
+    }
+    100%{
+        transform:translateY(5) ;
+    }}

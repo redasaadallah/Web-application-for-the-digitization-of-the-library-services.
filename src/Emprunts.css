@@ -1,0 +1,375 @@
+.barhome{
+    width: 100%;
+    height: 7vh;
+    position: fixed;
+    box-shadow: rgba(0, 0, 0, 0.5) 0px 5px 5px;
+    display: flex;
+    flex-direction: row;
+    top: 0;
+    background: transparent;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 100;
+    
+}
+.homebarcover{
+    background-color: #ffb109;
+position: absolute;
+width: 100%;
+height: 7vh;
+opacity: 0.5;
+}
+.logo{
+    margin-left: 2%;
+    z-index: 1;
+opacity:1;
+width: 10em;
+}
+
+.deconnect {
+  align-items: center;
+  background-image: linear-gradient(144deg,#AF40FF, #5B42F3 50%,#00DDEB);
+  border: 0;
+  border-radius: 5px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  box-sizing: border-box;
+  color: #FFFFFF;
+  display: flex;
+  font-family: Phantomsans, sans-serif;
+  font-size: 1em;
+  justify-content: center;
+  z-index: 1;
+   margin-right: 2%;
+  gap:5px;
+  
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  cursor: pointer;
+  height: 5vh;
+  width: 20%;
+}
+
+.deconnect:hover {
+  transform: scale(1.05);
+  transition: 1s ease-in-out;
+}
+#menu{
+    
+    display:inline-block;
+    width: 50%;
+    height: 4vh;
+    text-align: center;
+    
+}
+
+
+
+.link{
+    position: relative;
+    text-decoration: none;
+    color: #f0ebe7;
+    letter-spacing: 0.5px;
+    opacity: 1;
+    list-style: none;
+    width: 14vw;
+    font-family: "calibri", fantasy;
+    font-weight: bold;
+    display: inline;
+}
+
+    
+
+.inlink{
+    text-decoration: none;
+    color: #000000;
+    margin-left: 20px;
+    background-color: none;
+    display: inline;
+    font-size: 3vh;
+    text-align: center;
+
+    
+}
+#menu:hover .inlink {
+opacity: 0.2;
+cursor: pointer;
+transition:0.6s ease;
+color: #2f7fda;
+}
+.inlink:hover{
+    color: #2f7fda;
+}
+#menu .inlink:hover{
+    opacity: 1;
+    transition: opacity 0.6s ease;
+    border-bottom: 3px solid;
+
+}
+.homecover{
+    width: 100%;
+    height: 90vh;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.imgcover{
+    position: absolute;
+    width: 100%;
+    height: 90vh;
+    opacity: 0.5;
+    z-index: -1;
+
+}
+.date{
+    text-align: center;
+    font-family: 'Kotta One';
+    font-size: 5em;
+    margin-top: 10%;
+}
+.titlewell{
+    margin-top: -2%;
+    font-family: 'Kreon';
+    text-align: center;
+    font-size: 4vw;
+}
+span{
+    color:#2669e4
+}
+.iconwell{
+    width: 30vh;
+    margin-left: 80%;
+    margin-top: -6%;
+}
+
+
+#pdfopened{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:2%;
+    box-shadow: rgba(0,0,0,1) 0px 0px 5px;
+    transition: 1s ease;
+    position: fixed;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    z-index: 100;
+
+}
+#black{
+    opacity: 0.9;
+}
+.myDiv{
+    background-color: #000000;
+}
+.confirmerbuttons{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#fermeropenedpdf{
+    margin: 0;
+}
+
+
+/* ============================card======================== */
+/* empruntexist */
+
+.empruntexist{
+    width: 80%;
+    height: 40vh;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: rgba(0,0,0,1) 0px 0px 5px;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    background-color: #13f26f;
+    transition: 1s ease;
+    
+}
+.empruntexist:hover{
+    box-shadow: rgba(0, 0, 0, 0.5) 0px 0px 40px;
+    transform: scale(1.02);
+    transform: translateY(-2%);
+}
+.empruntexistback{
+    position:absolute;
+    right: 5%;
+    top:10%;
+    transform: rotate(-9deg);
+    opacity: 0.5;
+}
+.empruntexist1{
+    width: 15%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 1%;
+}
+
+.empruntexistimg{
+width: 10vw;
+border-radius:20px ;
+}
+.empruntexistgenre{
+    font-family: "Calibri";
+    font-weight: bolder;
+    background-color: #13f26f;
+    border-radius: 4px;
+    color: white;
+    font-size: 1vw;
+    padding: 5px 10px;
+    width:25%;
+    text-align: center;
+}
+.empruntexist2{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    padding-left:20px;
+    justify-content: space-between;
+}
+.empruntexisttitre{
+text-align: center;
+font-family: "Calibri";
+font-size: 2.5vw;
+}
+.empruntexistdebut {
+    font-family: "Algerian";
+    font-size: 1.5vw;
+    margin-bottom:-1%;
+    margin-top: -2%;
+}
+.empruntexistfin{
+    font-family: "Algerian";
+    font-size: 1.5vw;
+    margin-bottom:-1%
+
+}
+.empruntexiststatut{
+    font-family: "Nosifer Caps";
+    animation: colorchange 3s infinite alternate;
+    
+}
+.empruntexistbtn {
+  align-items: center;
+  background-image: linear-gradient(144deg,#AF40FF, #5B42F3 50%,#00DDEB);
+  border: 0;
+  border-radius: 5px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  box-sizing: border-box;
+  color: #FFFFFF;
+  display: flex;
+  font-family: Phantomsans, sans-serif;
+  font-size: 1em;
+  justify-content: center;
+  z-index: 1;
+   margin-right: 2%;
+  margin-bottom: 2%;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  cursor: pointer;
+  height: 5vh;
+  width: 20%;
+margin-left: 80%;
+}
+.empruntexistbtn:hover {
+  transform: scale(1.05);
+  transition: 1s ease-in-out;
+}
+.empruntexistbtn:active{
+    transform: scale(0.5);
+      transition: 1s ;
+
+}
+@keyframes colorchange{
+    0%{
+        color:white;
+    }
+    25%{
+        color:green;
+    }
+    50%{
+        color:orange;
+    }
+    75%{
+        color:yellow;
+    }
+    100%{
+        color:blue;
+    }
+}
+.aucunlivre{
+    text-align: center;
+    font-family: "Algerian";
+    font-size: 5vw;
+    font-weight: bolder;
+    width: 100%;
+margin-top: 5%;
+
+}
+
+/* =========================================================== */
+
+.bottom{
+    width: 100%;
+    background-color: #24c3fd;
+    height: 40vh;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+
+}
+.bottom1{
+    height: 40em;
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+    justify-content: space-evenly;
+}
+.bottom1>*{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap:5px;
+}
+.bottom img{
+    height: 5vh;
+    width:5vw;
+
+}
+.info{
+    font-size: 0.8em;
+    text-align: center;
+}
+
+.bottom2{
+    height: 60em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+
+}
+#logobottom{
+    width: 25%;
+    height: 20vh;
+}
+.rights{
+    font-family: "Kreon";
+    color: #FFFFFF;
+    font-size: medium;
+}

@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+body{
+    /* background-image: url("cover3.jpg"); */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    
+.cover{
+  position:absolute;
+  width: 100vw;
+  height: 100vh;
+}    
+}
+.App{
+    width: 55vw;
+    height: 500px;
+    border-radius: 20px;
+    opacity: 1;
+    backdrop-filter: blur(5px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    position: absolute;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.un{
+    font-size: 2.5vw;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    color: #FFFFFF;   
+}
+.deux{
+  text-align: center;
+  font-size: 1.5vw;
+  color: #fbffff;
+}
+
+
+/* CSS */
+.commencer {
+  align-items: center;
+  background-image: linear-gradient(144deg,#AF40FF, #5B42F3 50%,#00DDEB);
+  border: 0;
+  border-radius: 5px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  box-sizing: border-box;
+  color: #FFFFFF;
+  display: flex;
+  font-family: Phantomsans, sans-serif;
+  font-size: 20px;
+  justify-content: center;
+  line-height: 1em;
+  max-width: 100%;
+  min-width: 140px;
+  padding: 19px 24px;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  cursor: pointer;
+  height: 5vh;
+  width: 15vw;
+}
+
+.commencer:hover {
+  transform: scale(1.05);
+  transition: 1s ease-in-out;
+}
+
+

@@ -1,0 +1,267 @@
+/* inscrireetu */
+.Topbaretu{
+  width: 100%;
+  height: 6vh;
+  backdrop-filter: blur(5px);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: rgba(0, 0, 0, 0.5) 0px 1px 100px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+  
+}
+.coveretu{
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+}
+.bartitle{
+  font-size: 1.3vw;
+  text-align: right;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin-right: 2%;
+
+  
+}
+.formtitle{
+    font-size: 1.3vw;
+  text-align: right;
+  font-family:  Arial, sans-serif;
+  margin-bottom: 4%;
+}
+.logo{
+    margin-left: 2%;
+}
+.inscrire{
+  width: 60vw;
+  height: 80vh;
+  background-color: #ffffff;
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform: translate(-50%,-50%);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    animation: detu 2s ease-in-out  1 both;
+
+}
+.designetu{
+    background-image:url("design1.jpg");
+    background-position: center;
+    width: 31%;
+
+    border-radius: 0 10px 10px 0;
+    box-shadow: -10px 0 4px rgba(0, 0, 0, 0.4); /* left shadow */
+
+
+}
+.inscriretu{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  height: 80vh;
+  box-shadow: rgba(247, 2, 2, 0) 0px 5px 15px;
+  gap:2%
+  
+}
+
+.backetu{
+  position: absolute;
+  z-index: -1;
+  opacity: 0.15;
+    height: inherit;
+    width: inherit;
+    border-radius: 2%;
+  
+}
+.inscrircover{
+    width: 70%; 
+    height: 80vh;
+    
+    
+    
+    
+     
+}
+/* From Uiverse.io by AbanoubMagdy1 */ 
+.wave-group {
+  position: relative;
+  /* background-color: #F09819; */
+  width: 65%;
+  
+  
+}
+
+ .input  {
+  font-size: 1em;
+  padding: 10px 10px 10px 5px;
+  display: block;
+  width: 95%;
+  height: 1vh;
+  background: transparent;
+  border: 1px solid;
+  border-color:#FFB109;
+  border-radius: 2px;
+  
+}
+.filiereetu{
+    background: transparent;
+    border: 1 solid;
+    border-color:#FFB109;
+    border-radius: 2px;
+    width: 30%;
+    height: 4vh;
+    font-size: 0.7em;
+}
+.filiere:focus{
+    outline: none;
+    cursor: pointer;
+}
+.wave-group .input:focus {
+  outline: none;
+  
+  
+}
+
+.wave-group .label {
+  
+  font-size: 10px;
+  font-weight: normal;
+  position: absolute;
+  pointer-events: none;
+  left: 5px;
+  top: 8px;
+  display: flex;
+}
+
+.wave-group .label-char {
+  transition: 0.2s ease all;
+  transition-delay: calc(var(--index) * .05s);
+}
+
+.wave-group .input:focus ~ label .label-char,
+.wave-group .input:valid ~ label .label-char {
+  transform: translateY(-20px);
+  font-size: 10px;
+  color: #5264AE;
+  z-index: 100;
+}
+p{
+    font-size: 1vw;
+    margin-top: 2%;
+    width: 50%;
+}
+.option{
+    font-size: 0.8em;
+}
+.commencer {
+    margin-top: 30px;
+  align-items: center;
+  background-image: linear-gradient(144deg,#AF40FF, #5B42F3 50%,#00DDEB);
+  border: 0;
+  border-radius: 5px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  box-sizing: border-box;
+  color: #FFFFFF;
+  display: flex;
+  font-family: Phantomsans, sans-serif;
+  font-size: 0.8em;
+  justify-content: center;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  cursor: pointer;
+  height: 2px;
+  width: 65%;
+}
+
+.commencer:hover {
+  transform: scale(1.05);
+  transition: 1s ease-in-out;
+}
+
+
+/* CSS */
+.button-59 {
+  align-items: center;
+  background-color: transparent;
+  border: 2px solid #3A0BF9;
+  box-sizing: border-box;
+  color: #3A0BF9;
+  cursor: pointer;
+  display: inline-flex;
+  fill: #000;
+  font-family: Inter,sans-serif;
+  font-size: 0.8em;
+  font-weight: 600;
+  height: 48px;
+  justify-content: center;
+  letter-spacing: -.8px;
+  line-height: 24px;
+  min-width: 140px;
+  outline: 0;
+  padding: 0 17px;
+  text-align: center;
+  text-decoration: none;
+  transition: all .3s;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  width: 50%;
+  border-radius: 5px;
+  height: 5vh;
+}
+
+
+
+.button-59:hover {
+  border-color: #06f;
+  color: #06f;
+  fill: #06f;
+  background-color: #bbebee;
+}
+
+hr{
+    height: 0.1vh;
+    background-color: #982AE1;
+    border: none;
+}
+.etuens{
+    width: 65%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.2vw;
+
+}
+.etu{
+    display: inline-block;
+    width: 50%;
+}
+.ens{
+    border: none;
+    display: inline-block;
+    width: 50%;
+}
+
+
+/* ================================================ */
+@keyframes detu{
+  0%{
+   transform: translate(-50%,-40%);
+  }
+  50%{
+     transform: translate(-50%,-54%);
+  }
+  
+  100%{
+     transform: translate(-50%,-50%);
+  }
+}
